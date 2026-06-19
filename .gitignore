@@ -1,0 +1,10 @@
+# Dependencies and Build Artifacts at Root
+node_modules/
+dist/
+.bin/
+.vite/
+.next/
+out/
+.env
+*.log
+.DS_Store
